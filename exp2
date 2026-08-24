@@ -1,0 +1,42 @@
+<!DOCTYPEhtml>
+<html>
+<head>
+<title>Button Click Event</title>
+<style>
+button {
+margin: 10px;
+padding: 10px 20px;
+font-size: 16px;
+}
+#output {
+margin-top: 20px;
+font-size: 18px;
+color: green;
+}
+</style>
+</head>
+<body>
+<h2>Click Event Handler Example</h2>
+<button id="btn1">Click Me 1</button>
+<button id="btn2">Click Me 2</button>
+<button id="btn3">Click Me 3</button>
+<div id="output"></div>
+<!-- Link to external JavaScript file-->
+<script src="script.js"></script>
+</body>
+</html>
+//Script.JS Code
+// Function to display a message in the output div
+function handleClick(message) {
+document.getElementById("output").innerText = message;
+}
+// Attach event listeners to buttons
+document.getElementById("btn1").addEventListener("click", function () {
+handleClick("Button 1 was clicked!");
+});
+document.getElementById("btn2").addEventListener("click", function () {
+handleClick("Button 2 was clicked!");
+});
+document.getElementById("btn3").addEventListener("click", function () {
+handleClick("Button 3 was clicked!");
+});
